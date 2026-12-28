@@ -122,8 +122,7 @@ Every time you change `Code.gs`: **Deploy -> Manage deployments -> Edit -> New v
 
 ## Security
 
-- **Never upload** your real `SECRET`, `STAFF` code or web app URL to GitHub.
-- Do not upload screenshots that show the merchant number, customer numbers or TrxIDs.
-- Do not store your bKash PIN, password or OTP in the script.
-- Give the link containing the `STAFF` code only to counter staff. Change the code if someone leaves the job.
-- Share the Google Sheet only with people who need it.
+- **Do not upload** screenshots that show the merchant number, customer numbers or TrxIDs.
+- **Do not store** your bKash PIN, password or OTP in the script.
+- Give the link containing the `STAFF` code only to counter staff. **Change the code** if someone leaves the job.
+- Share the Google Sheet only with people who **need it**.
